@@ -14,11 +14,28 @@ My research focuses on **AI agents** and **LLM post-training**, currently center
 ## 🔥 News
 {: #news}
 
-- **Dec. 2026** — We released [Video Models as Generative Renderers](https://arxiv.org/abs/2612.02428), a survey of how video models render scenes specified by external inputs. Explore the [project hub](https://genrender-hub.github.io/).
-- **Nov. 2026** — We introduced [VibeVideoAgent](https://arxiv.org/abs/2611.34237), a framework that helps coding agents inspect and refine video drafts during production.
-- **Nov. 2026** — We released [VibePrevisBench](https://vibeprevisbench.github.io/), evaluating coding agents on executable 4D scenes and their rendered videos. [Code](https://github.com/vibeprevisbench/vibeprevisbench) and [data](https://huggingface.co/datasets/Kling-Keye/vibeprevisbench) are available.
-- **Oct. 2026** — We released [VibeVideoBench](https://vibevideobench.github.io/), a benchmark for multimodal agents that create videos through code.
-- **Sep. 2026** — [STDec](https://arxiv.org/abs/2604.06330) was accepted to **NeurIPS 2026**!
+<ol class="news-timeline" role="list">
+  <li>
+    <time datetime="2026-12">2026.12</time>
+    <div>We released <a href="https://arxiv.org/abs/2612.02428">Video Models as Generative Renderers</a>, a survey of how video models render scenes specified by external inputs. Explore the <a href="https://genrender-hub.github.io/">project hub</a>.</div>
+  </li>
+  <li>
+    <time datetime="2026-11">2026.11</time>
+    <div>We introduced <a href="https://arxiv.org/abs/2611.34237">VibeVideoAgent</a>, a framework that helps coding agents inspect and refine video drafts during production.</div>
+  </li>
+  <li>
+    <time datetime="2026-11">2026.11</time>
+    <div>We released <a href="https://vibeprevisbench.github.io/">VibePrevisBench</a>, evaluating coding agents on executable 4D scenes and their rendered videos. <a href="https://github.com/vibeprevisbench/vibeprevisbench">Code</a> and <a href="https://huggingface.co/datasets/Kling-Keye/vibeprevisbench">data</a> are available.</div>
+  </li>
+  <li>
+    <time datetime="2026-10">2026.10</time>
+    <div>We released <a href="https://vibevideobench.github.io/">VibeVideoBench</a>, a benchmark for multimodal agents that create videos through code.</div>
+  </li>
+  <li>
+    <time datetime="2026-09">2026.09</time>
+    <div><a href="https://arxiv.org/abs/2604.06330">STDec</a> was accepted to <strong>NeurIPS 2026</strong>!</div>
+  </li>
+</ol>
 
 ## 📝 Publications
 {: #publications}
