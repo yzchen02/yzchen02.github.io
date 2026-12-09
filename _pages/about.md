@@ -7,7 +7,7 @@ redirect_from:
   - /about.html
 ---
 
-I am a master's student at <a href="https://www.tju.edu.cn/"><img class="affiliation-icon" width="20" height="20" src="/images/tju-icon.png" alt="">Tianjin University</a>, advised by Prof. [Jiale Cao](https://jialecao001.github.io/), and a research intern at the Foundation Model Center at <a class="company-link" href="https://app.klingai.com/"><img class="affiliation-icon" width="20" height="20" src="/images/kling-icon.png" alt="">Kling AI</a> through the **K-Star Talent Program**. I am fortunate to work closely with [Xuyang Liu](https://xuyang-liu16.github.io/).
+I am a master's student at <a href="https://www.tju.edu.cn/"><img class="affiliation-icon" width="20" height="20" src="/images/tju-icon.png" alt="">Tianjin University</a>, advised by Prof. [Jiale Cao](https://jialecao001.github.io/), and a research intern at the Foundation Model Center at <a class="company-link" href="https://app.klingai.com/"><img class="affiliation-icon" width="20" height="20" src="/images/kling-icon.png" alt="">Kling AI</a> through the **<small aria-hidden="true">★</small> K-Star Talent Program**. I am fortunate to work closely with [Xuyang Liu](https://xuyang-liu16.github.io/).
 
 My research focuses on **AI agents** and **LLM post-training**, currently centered on **visual coding agents**. With broad experience in post-training, data synthesis pipelines, and **agentic RL**, I build environments where LLMs write code, render videos and animated Blender scenes, and inspect the results. I also design evaluation benchmarks and end-to-end training workflows for supervised fine-tuning (SFT) and reinforcement learning (RL), focusing on training agents to iteratively refine their work from **visual feedback**.
 
